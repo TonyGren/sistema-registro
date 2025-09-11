@@ -2,3 +2,5 @@
 
 - Estado del proyecto: En construcción.
 
+Para ejecutar el sistema debes colocar 
+'''nmp install react'''
